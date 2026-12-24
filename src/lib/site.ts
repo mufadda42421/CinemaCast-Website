@@ -1,5 +1,5 @@
 export const DOWNLOAD_URL =
-  "https://github.com/mufadda42421/CinemaCast/releases/download/v1.0.0/CinemaCast_1.0.0_x64-setup.exe";
+  "https://github.com/mufadda42421/CinemaCast/releases/download/v1.1.0/CinemaCast_1.0.0_x64-setup.exe";
 
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "https://cinemacast.example";

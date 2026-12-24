@@ -8,3 +8,6 @@ next-env.d.ts
 .DS_Store
 
 .freebuff/
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/
